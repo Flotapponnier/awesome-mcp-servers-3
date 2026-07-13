@@ -59,7 +59,6 @@ Servers for interacting with email, chat platforms, SMS, or notification service
 - [panxingfeng/mcp_server_wechat](https://github.com/panxingfeng/mcp_server_wechat): Facilitates automated WeChat message sending and chat history retrieval using MCP technology.
 - [mailmodo/mailmodo-mcp](https://github.com/mailmodo/mailmodo-mcp): Facilitates seamless integration of Mailmodo with Claude Desktop and other MCP-supported clients, offering comprehensive tools for email campaign management and contact list operations.
 - [saintGeorge13/wx-mcp](https://github.com/saintGeorge13/wx-mcp): Automates message replies using wxauto and MCP integration.
-- [curious-pm/mcp-trello](https://github.com/curious-pm/mcp-trello): Facilitates seamless Trello integration by managing boards, lists, and cards through the Trello API.
 - [chenningling/feishu-webhook-mcp](https://github.com/chenningling/feishu-webhook-mcp): Facilitates sending messages to Feishu custom bots via Webhook using the MCP protocol.
 - [illegalagents/mpc-chat-discord-server](https://github.com/illegalagents/mpc-chat-discord-server): Facilitates LLM interactions with Discord channels, enabling message sending and reading through Discord's API.
 - [AlgoHacker3112/Whatsapp-MCP](https://github.com/AlgoHacker3112/Whatsapp-MCP): Facilitates seamless interaction with WhatsApp through Claude by enabling message retrieval, contact search, and media exchange via the WhatsApp web multidevice API.
@@ -67,7 +66,6 @@ Servers for interacting with email, chat platforms, SMS, or notification service
 - [hidechae/zendesk-help-center-mcp-server](https://github.com/hidechae/zendesk-help-center-mcp-server): Integrates Zendesk Help Center with MCP-compatible clients for seamless article search and retrieval.
 - [barantt/wxauto-mcp](https://github.com/barantt/wxauto-mcp): Facilitates automated interactions with the WeChat client, enabling message sending and receiving through the wxauto library.
 - [Varrion/mcp-google-calendar](https://github.com/Varrion/mcp-google-calendar): Facilitates seamless integration with Google Calendar, enabling LLMs to manage and analyze calendar events through a standardized interface.
-- [binaryYuki/RIE-Discord-MCP](https://github.com/binaryYuki/RIE-Discord-MCP): Effortlessly expose FastAPI endpoints as Model Context Protocol tools with zero configuration.
 - [Imsharad/gmail-mcp-server](https://github.com/Imsharad/gmail-mcp-server): Facilitates seamless interaction with Gmail through AI assistants using the Model Context Protocol.
 - [kazemsoft/mcp-sms-ir](https://github.com/kazemsoft/mcp-sms-ir): Facilitates AI assistants in sending SMS messages via SMS.ir API, supporting single, bulk, and verification code messaging.
 - [tldv-public/tldv-mcp-server](https://github.com/tldv-public/tldv-mcp-server): Facilitates seamless integration of tl;dv's meeting intelligence across Google Meet, Zoom, and Microsoft Teams through a unified MCP server interface.
@@ -111,7 +109,6 @@ Servers for interacting with email, chat platforms, SMS, or notification service
 - [YCloud-Developers/ycloud-whatsapp-mcp-server](https://github.com/YCloud-Developers/ycloud-whatsapp-mcp-server): Facilitates seamless interaction between AI models and YCloud WhatsApp API by automatically generating MCP tools from OpenAPI specifications.
 - [rexanity/quickvoice_mcp](https://github.com/rexanity/quickvoice_mcp): Facilitates communication with QuickVoice AI Voice agents for initiating and managing voice calls.
 - [hexbee/mcp-chat](https://github.com/hexbee/mcp-chat): MCP-Chat is a modern AI chat application built with Next.js, offering dynamic MCP server configuration and integration for enhanced functionalities like file management and web search.
-- [aimino/notify-mcp](https://github.com/aimino/notify-mcp): Facilitates AI assistants in sending Windows desktop notifications via a Model Context Protocol server using win10toast.
 - [pinkpixel-dev/blabber-mcp](https://github.com/pinkpixel-dev/blabber-mcp): Blabber-MCP enables LLMs to produce high-quality spoken audio using OpenAI's Text-to-Speech API, with customizable voice and format options.
 - [Yakirbe/just-my-kids](https://github.com/Yakirbe/just-my-kids): A WhatsApp bot that uses face recognition to notify parents when their children appear in group photos, reducing the need to scroll through numerous images.
 - [Oliviergg/boring-news-mcp](https://github.com/Oliviergg/boring-news-mcp): A Python server library enabling interaction with the Boring News API to fetch and summarize daily news through a MCP server.
